@@ -2273,3 +2273,11 @@ Title: [Проблема] Стал хуже грузиться стим
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19263
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19263
+Title: [Проблема] Не запускаются игры юбисофт с запретом
+
+Found domains:
+gist.github.com
