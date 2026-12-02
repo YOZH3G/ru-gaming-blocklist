@@ -23,6 +23,7 @@ STATIC_DOMAINS = [
 ]
 
 OUTPUT = ROOT / "games" / "Fallout76_AWS.txt"
+DOMAINS = ["*.auth.xboxlive.com", *profile_domains(OUTPUT, STATIC_DOMAINS)]
 
 
 def sort_networks(values: set[str]) -> list[str]:
@@ -65,7 +66,7 @@ def build_list(payload: dict) -> tuple[list[str], str | None]:
         and item.get("service") == TARGET_SERVICE
         and item.get("ipv6_prefix")
     )
-    return profile_domains(OUTPUT, STATIC_DOMAINS) + sort_networks(networks), payload.get("createDate")
+    return DOMAINS + sort_networks(networks), payload.get("createDate")
 
 
 def main() -> int:
@@ -73,7 +74,7 @@ def main() -> int:
     entries, create_date = build_list(payload)
     OUTPUT.write_text("\n".join(entries) + "\n", encoding="utf-8")
 
-    domain_count = len(profile_domains(OUTPUT, STATIC_DOMAINS))
+    domain_count = len(DOMAINS)
     print(
         f"Updated {OUTPUT.relative_to(ROOT)}: "
         f"{domain_count} domains + {len(entries) - domain_count} CIDRs "
