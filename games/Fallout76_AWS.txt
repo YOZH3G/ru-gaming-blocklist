@@ -3,6 +3,7 @@
 *.p76prod.systems
 ap-southeast-2-prod-prodpc01-reg-httpping.p76prod.systems
 api.bethesda.net
+auth.xboxlive.com
 bethesda.net
 eu-central-1-prod-prodpc01-reg-httpping.p76prod.systems
 eu-west-1-prod-prodpc01-reg-httpping.p76prod.systems

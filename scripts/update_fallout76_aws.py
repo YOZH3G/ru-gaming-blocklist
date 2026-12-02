@@ -10,6 +10,7 @@ TARGET_REGIONS = {"ap-southeast-2", "eu-central-1", "eu-west-1", "us-east-1", "u
 TARGET_SERVICE = "EC2"
 STATIC_DOMAINS = [
     "api.bethesda.net",
+    "auth.xboxlive.com",
     "bethesda.net",
     "fallout.bethesda.net",
     "p76prod.systems",
