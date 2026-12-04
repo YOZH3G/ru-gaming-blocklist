@@ -2281,3 +2281,28 @@ Title: [Проблема] Не запускаются игры юбисофт с
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19325
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19325
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19339
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19339
+Title: [Проблема] Запуск файлов
+
+Found domains:
+gist.github.com
+ucrtbase.exe
+
+## Flowseal/zapret-discord-youtube #19367
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19367
+Title: [Проблема] PUBG 2612.1.1 - FFFFF Время подключения истекло
+
+Found domains:
+gist.github.com
