@@ -2306,3 +2306,22 @@ Title: [Проблема] PUBG 2612.1.1 - FFFFF Время подключени�
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19398
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19398
+Title: [Проблема] Опять погиб стим
+
+Found domains:
+gist.github.com
+s.team
+akamaihd.net
+akamaitechnologies.com
+
+## Flowseal/zapret-discord-youtube #19399
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19399
+Title: [Проблема] Добавьте фильтрацию для лиц. серверов майнкрафт, я пишу как это сделать, исправить вход на лицуху
+
+Found domains:
+winws2.exe
