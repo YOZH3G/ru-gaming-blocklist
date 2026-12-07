@@ -2325,3 +2325,19 @@ Title: [Проблема] Добавьте фильтрацию для лиц. �
 
 Found domains:
 winws2.exe
+
+## Flowseal/zapret-discord-youtube #19472
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19472
+Title: [Проблема]везде ошибки
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19493
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19493
+Title: [Проблема] с заходом на лицензионные сервера майнкрафт
+
+Found domains:
+gist.github.com
