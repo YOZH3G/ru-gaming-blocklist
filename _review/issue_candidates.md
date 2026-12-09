@@ -2341,3 +2341,11 @@ Title: [Проблема] с заходом на лицензионные сер
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19577
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19577
+Title: [Проблема] Не получается войти в аккаунт Riot Game
+
+Found domains:
+gist.github.com
