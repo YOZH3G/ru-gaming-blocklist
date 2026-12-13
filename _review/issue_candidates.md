@@ -2377,3 +2377,27 @@ Title: [Проблема] Не грузится магазин стима
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19680
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19680
+Title: [Проблема] Не работает Стим
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19694
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19694
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19706
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19706
+Title: [Проблема] сильно режется скорость интернета с включенным запретом
+
+Found domains:
+gist.github.com
