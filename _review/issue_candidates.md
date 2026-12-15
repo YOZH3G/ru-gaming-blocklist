@@ -2401,3 +2401,19 @@ Title: [Проблема] сильно режется скорость инте�
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19751
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19751
+Title: [Проблема] при включении zapret 2.0.0 интерфейс стим ломается
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19765
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19765
+Title: [Проблема] Не работает Стим
+
+Found domains:
+gist.github.com
