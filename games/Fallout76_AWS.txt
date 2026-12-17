@@ -1251,6 +1251,7 @@ us-east-2-prod-prodpc01-glb-bps-pushy.p76prod.systems
 2a05:d01d::/36
 2a05:d01f::/36
 2a05:d024::/36
+2a05:d024:1000::/36
 2a05:d024:8000::/36
 2a05:d028::/36
 2a05:d02b::/36
