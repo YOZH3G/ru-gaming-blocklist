@@ -1561,7 +1561,6 @@ rust.exe
 ## Flowseal/zapret-discord-youtube #16123
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/16123
-Title: [Проблема] 5к пинга или отвал discord полностью (RUST)
 
 Found domains:
 windivert64.sys
@@ -1684,7 +1683,6 @@ gist.github.com
 ## Flowseal/zapret-discord-youtube #16962
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/16962
-Title: [Проблема] Катку в кс не регает
 
 Found domains:
 gist.github.com
@@ -1717,7 +1715,6 @@ winws.exe
 ## Flowseal/zapret-discord-youtube #17057
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/17057
-Title: [Проблема]
 
 Found domains:
 gist.github.com
@@ -2414,6 +2411,22 @@ gist.github.com
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19765
 Title: [Проблема] Не работает Стим
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19801
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19801
+Title: [Проблема] Почти все стратегии ломают стим твич и вк
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19863
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19863
+Title: [Проблема] Не работает EpicAuth
 
 Found domains:
 gist.github.com
