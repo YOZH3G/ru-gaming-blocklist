@@ -144,6 +144,7 @@ global.bat.zip
 ## Flowseal/zapret-discord-youtube #2888
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/2888
+Title: [Проблема] Path of Exile 2 пустой магазин
 
 Found domains:
 winws.exe
@@ -1619,7 +1620,6 @@ gist.github.com
 ## Flowseal/zapret-discord-youtube #16786
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/16786
-Title: [Проблема] Стим не запускает игры с запретом
 
 Found domains:
 gist.github.com
@@ -2426,7 +2426,14 @@ gist.github.com
 ## Flowseal/zapret-discord-youtube #19863
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19863
-Title: [Проблема] Не работает EpicAuth
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #19915
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19915
+Title: [Проблема] Не грузит магазин стима
 
 Found domains:
 gist.github.com
