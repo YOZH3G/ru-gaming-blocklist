@@ -2437,3 +2437,21 @@ Title: [Проблема] Не грузит магазин стима
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19936
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19936
+Title: Фикс стима
+
+Found domains:
+s.team
+akamaihd.net
+akamaitechnologies.com
+
+## Flowseal/zapret-discord-youtube #19947
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19947
+Title: [Проблема]  Запрет на дает играть в игру
+
+Found domains:
+gist.github.com
