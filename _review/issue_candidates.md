@@ -2455,3 +2455,25 @@ Title: [Проблема]  Запрет на дает играть в игру
 
 Found domains:
 gist.github.com
+
+## Flowseal/zapret-discord-youtube #19969
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19969
+Title: [Проблема] Высокий пинг на европейский серверах майнкрафта
+
+Found domains:
+gist.github.com
+winws2.exe
+blobs.lua
+zapret-lib.lua
+zapret-antidpi.lua
+discord.media
+www.google.com
+
+## Flowseal/zapret-discord-youtube #19981
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19981
+Title: [Проблема] в стиме
+
+Found domains:
+gist.github.com
