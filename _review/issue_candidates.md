@@ -2456,6 +2456,14 @@ Title: [Проблема]  Запрет на дает играть в игру
 Found domains:
 gist.github.com
 
+## Flowseal/zapret-discord-youtube #19957
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19957
+Title: [Проблема] Не работает ютуб вообще
+
+Found domains:
+gist.github.com
+
 ## Flowseal/zapret-discord-youtube #19969
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19969
@@ -2474,6 +2482,22 @@ www.google.com
 
 Source: https://github.com/Flowseal/zapret-discord-youtube/issues/19981
 Title: [Проблема] в стиме
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #20049
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/20049
+Title: [Проблема]
+
+Found domains:
+gist.github.com
+
+## Flowseal/zapret-discord-youtube #20051
+
+Source: https://github.com/Flowseal/zapret-discord-youtube/issues/20051
+Title: Как отключить рекламу ютуб
 
 Found domains:
 gist.github.com
