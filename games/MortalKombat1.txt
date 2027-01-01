@@ -4,7 +4,7 @@ datarouter.apps.netherrealm.com
 k1-api.wbagora.com
 mortalkombat.com
 prod-network-api.wbagora.com
-3.218.184.99/32
+13.223.197.113/32
 18.205.184.40/32
 23.23.22.141/32
 23.23.116.237/32
